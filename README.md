@@ -1,68 +1,26 @@
-# Hey there, I'm Bohdan 👋
+<a href="https://boe.lesiv.dev/"><img src="board.svg" width="100%" alt="Black circuit board with gold rings and LED eyes. Bohdan Lesiv, senior Python engineer: AI systems and cloud infrastructure."></a>
 
-Full-stack engineer who likes building things that actually work. Been coding for 10+ years, mostly in the startup/founding engineer space where you wear all the hats and ship features fast.
+I build Python backends, the AI on top of them and the cloud they run on. 10+ years in software, mostly healthcare since 2021. Based in London and open to senior, staff and lead roles.
 
-## What I do
+**[Case studies and CV](https://boe.lesiv.dev/)** · [LinkedIn](https://www.linkedin.com/in/bohdanlesiv/) · [Telegram](https://t.me/bodharma) · [bohdan@lesiv.dev](mailto:bohdan@lesiv.dev)
 
-I build end-to-end systems—Python backends (FastAPI is my jam), React frontends, data pipelines, ML integrations, the whole stack. I've worked on everything from processing thousands of healthcare records per second to building AI pipelines for patient data, to optimizing computer vision systems that won multimillion-dollar contracts.
+## Recent work
 
-Currently weekend indie dev at [EphyrTech](https://landing.ephyrtech.com) and foundig engineer [CibaHealth](https://cibahealth.com), where I get to architect systems from scratch and solve interesting problems.
+- **[Messaging platform](https://boe.lesiv.dev/work/hipaa-messaging-platform/), Ciba Health.** Replaced Twilio with FastAPI, PostgreSQL and NATS. 186,404 messages reconciled, zero gaps.
+- **[Patient health summaries](https://boe.lesiv.dev/work/llm-health-summaries/), Ciba Health.** Written daily with LangChain and Claude on Amazon Bedrock.
+- **Regulatory RAG, stealth startup.** Hybrid search with cited passages. Two LLM judges, and a human when they disagree.
+- **GCP platform, stealth startup.** Built from an empty project in OpenTofu, with keyless deploys.
 
-### Recent work I'm proud of:
-- Built data pipelines handling 1000s of records/second with fraud detection acceleration
-- Re-engineered billing systems that helped raise $1M from clients
-- Cut ML model retraining time by 40% through better data processing
-- Led a zero-downtime system migration that cut costs in half
+## After hours
 
-## Currently tinkering with
+<img src="terminal.svg" width="100%" alt="Terminal listing my NixOS machines and hardware projects: a ThinkPad T480, a Raspberry Pi radio receiver, a home lab, an e-ink reader on my own PCB, a keyboard tap for a robot arm and a climate station.">
 
-- **Golang, Swift** - because there is more than just a Python
-- **AI agents, pipelines, RAGs** - to be in sync with Tech reality
-- **Data engineering** - building better pipelines and ETL systems
+Also photography, drawing, and esoteric traditions, Western and Eastern. The board says *odo cicle qaa*, Enochian for "open the mysteries of your creation".
 
-## Projects on GitHub
+## Open source
 
-Some things I've been working on (mix of utility tools and experiments):
-
-- [**edi_reader**](https://github.com/bodharma/edi_reader) - Python library for parsing EDI files (healthcare data interchange)
-- [**clinic-data-gen**](https://github.com/bodharma/clinic-data-gen) - Generate synthetic clinical data for testing
-- [**invoice-generator**](https://github.com/bodharma/invoice-generator) - TypeScript-based invoice generation
-- [**kafka_k8s_performance_testing**](https://github.com/bodharma/kafka_k8s_performance_testing) - Load/stress testing for Kafka on Kubernetes
-- [**mono2notion**](https://github.com/bodharma/mono2notion) - Auto-sync Monobank transactions to Notion (personal finance tracking)
-
-Most of my professional work is in private repos, but I try to open-source utilities when I can.
-
-## Tech I work with daily
-
-**Backend**: Python (FastAPI, Django, Flask), Golang, PostgreSQL, Redis, Elasticsearch
-**Frontend**: React, React Native, TypeScript, Tailwind
-**Data**: Pandas, Polars, Playwright/Selenium for scraping, proxy management
-**AI/ML**: LangChain, RAG patterns, scikit-learn, OpenCV, TensorFlow
-**Infrastructure**: Docker, Kubernetes, AWS (Lambda, S3, RDS, SQS, Bedrock), Kafka, CI/CD
-**Monitoring**: Grafana, Datadog, Sentry
-
-## Beyond the code
-
-When I'm not debugging or optimizing queries, I'm into:
-- **Visual art** - photography, drawing
-- **Esotericism** - exploring both Western and Eastern traditions
-- Generally just being curious about how things work
-
-## What I can help with
-
-If you're working on any of these, let's chat:
-- Test automation architecture and processes
-- API development and system design
-- Data pipelines and validation
-- ML/AI integrations
-- Scraping and data extraction at scale
-
-## Where to find me
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bohdanlesiv/)
-[![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/bodharma)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:bohdan@lesiv.dev)
-
----
-
-*Building useful software, one commit at a time. Always open to interesting problems and collaborations.*
+- [**callcapture**](https://github.com/bodharma/callcapture): private call recorder for macOS, transcribes on the device
+- [**belfort**](https://github.com/bodharma/belfort): sales-call copilot that suggests questions and draws the customer's process ([demo](https://bodharma.github.io/belfort/))
+- [**talker**](https://github.com/bodharma/talker): voice agent for psychology pre-assessment
+- [**ring-battery**](https://github.com/bodharma/ring-battery): Oura ring battery in the macOS menu bar
+- [**zero-trust-workflows**](https://github.com/bodharma/zero-trust-workflows): reusable GitHub Actions workflows
